@@ -1,0 +1,1 @@
+print("Merci à orange Digital center pour le soutien et l'accompagnement dans la réalisation de ce projet.")
